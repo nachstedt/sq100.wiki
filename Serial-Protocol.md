@@ -2,7 +2,7 @@
 As a description of the protocol used for serial communication with the Arival SQ100 heart rate computer is not available, it has to be reverse engineered using some hints from the known communication protocol for the Globalsat GH625. Here, the current state of knowledge is documented.
 
 ## General message format
-All exchanged messages follow a basic structe.
+All exchanged messages follow a basic structure.
 
 ### Messages from PC to SQ100
 |Start sequence | Payload Length | Command | Parameters | Checksum |
@@ -26,7 +26,7 @@ The checksum for a given message is given by sequentially "xoring" the bytes of 
     for b in payload:
         checksum^= b
 
-## Obtaining message headers from the device
+## Obtaining all track headers from the device
 ### Request
 #### Command 
 0x78
