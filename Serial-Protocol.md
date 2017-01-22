@@ -26,4 +26,32 @@ The checksum for a given message is given by sequentially "xoring" the bytes of 
     for b in payload:
         checksum^= b
 
+## Obtaining message headers from the device
+### Request
+#### Command 
+0x78
+#### Parameters
+None
+### Answer
+#### Command 
+0x78
+#### Parameters
+The parameters data is composed of blocks of 29 bytes each containing information about each tracks on the device.
+Each block is composed as follows:
+
+| Bytes | Content                 |
+|-------|-------------------------|
+| 0     | year                    |
+| 1     | month                   |
+| 2     | day                     |
+| 3     | hour                    |
+| 4     | minute                  |
+| 5     | second                  |
+| 6-9   | number of track points  |
+| 10-13 | total time of track     |
+| 14-17 | total distance          |
+| 18-19 | number of laps in track |
+| 20-25 | seems to be unused      |
+| 26-27 | id of track             |
+| 28    | seems to be unused      |
 
