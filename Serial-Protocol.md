@@ -93,7 +93,9 @@ The parameters contain of 58 bytes with the following information:
 | 10-13 | total time of track     |
 | 14-17 | total distance          |
 | 18-19 | number of laps in track |
-| 20-25 | seems to be unused (byte 23 contains an ununderstood 1) |
+| 20-21 | *seems to be unused*    |
+| 22-23 | memory block index      |
+| 24-25 | *seems to be unused*    |
 | 26-27 | id of track             |
 | 28    | 0x00 = track info type  |
 | 29-30 | calories                |
@@ -124,9 +126,7 @@ The second message received for every track contains information about the laps 
 | 10-13 | total time of track                |
 | 14-17 | total distance                     |
 | 18-19 | number of laps in track            |
-| 20-22 | *seems to be unused*               |
-| 23    | *ununderstood (found a 1)*         |
-| 24-27 | *seems to be unused*               |
+| 20-27 | *seems to be unused*               |
 | 28    | 0xAA = track info type             |
 | 29-32 | lap 1: accrued time                |
 | 33-36 | lap 1: total time                  |
