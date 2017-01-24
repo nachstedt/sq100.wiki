@@ -95,7 +95,7 @@ The parameters contain of 58 bytes with the following information:
 | 18-19 | number of laps in track |
 | 20-25 | seems to be unused (byte 23 contains an ununderstood 1) |
 | 26-27 | id of track             |
-| 28    | seems to be unused      |
+| 28    | 0x00 = track info type  |
 | 29-30 | calories                |
 | 31-32 | seems to be unused      |
 | 33-34 | maximum speed           |
@@ -127,7 +127,7 @@ The second message received for every track contains information about the laps 
 | 20-22 | *seems to be unused*               |
 | 23    | *ununderstood (found a 1)*         |
 | 24-27 | *seems to be unused*               |
-| 28    | *ununderstood (found a 170)*       |
+| 28    | 0xAA = track info type             |
 | 29-32 | lap 1: accrued time                |
 | 33-36 | lap 1: total time                  |
 | 37-40 | lap 1: total distance              |
@@ -164,7 +164,7 @@ Starting from the third message for a requested track, information about the ind
 | 18-19                  | number of laps in track            |
 | 20-23                  | start point index of this session  |
 | 24-27                  | end point index of this session    |
-| 28                     | *ununderstood (found a 85)*        |
+| 28                     | 0x55 = track info type             |
 | 29-32                  | point 0: latitude                  |
 | 33-36                  | point 0: longitude                 |
 | 37-38                  | point 0: altitude                  |
