@@ -171,16 +171,16 @@ Starting from the third message for a requested track, information about the ind
 | 39-40                  | *seems to be unused*               |
 | 41-42                  | point 0: speed                     |
 | 43                     | point 0: heart rate                |
-| 44                     | *seems to be unused*               |
-| 45-46                  | point 0: interval time             |
-| 47-53                  | *seems to be unused*               |
+| 44-45                  | *seems to be unused*               |
+| 46-47                  | point 0: interval time             |
+| 48-53                  | *seems to be unused*               |
 | ...                    |                                    |
 | 29+25i-<br>29+25i+3    | point i: latitude                  |
 | ...                    |                                    |
-| 29+25i+16-<br>29+25i+17| point i: interval time             |
+| 29+25i+17-<br>29+25i+18| point i: interval time             |
 | ...                    |                                    |
-| 29+25n+16-<br>29+25n+17| point n-1: interval time           |
-| 29+25n+18-<br>29+25n+24| *seems to be unused*               |
+| 29+25n+17-<br>29+25n+18| point n-1: interval time           |
+| 29+25n+19-<br>29+25n+24| *seems to be unused*               |
 
 ### Download finished
 Command: 0x8A
