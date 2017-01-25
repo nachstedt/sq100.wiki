@@ -171,15 +171,15 @@ Starting from the third message for a requested track, information about the ind
 | 39-40                  | *seems to be unused*               |
 | 41-42                  | point 0: speed                     |
 | 43                     | point 0: heart rate                |
-| 44-45                  | *seems to be unused*               |
-| 46                     | point 0: interval time             |
+| 44                     | *seems to be unused*               |
+| 45-46                  | point 0: interval time             |
 | 47-53                  | *seems to be unused*               |
 | ...                    |                                    |
 | 29+25i-<br>29+25i+3    | point i: latitude                  |
 | ...                    |                                    |
-| 29+25i+17              | point i: interval time             |
+| 29+25i+16-<br>29+25i+17| point i: interval time             |
 | ...                    |                                    |
-| 29+25n+17              | point n-1: interval time           |
+| 29+25n+16-<br>29+25n+17| point n-1: interval time           |
 | 29+25n+18-<br>29+25n+24| *seems to be unused*               |
 
 ### Download finished
